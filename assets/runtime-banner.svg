@@ -1,1 +1,57 @@
+<svg width="1200" height="360" viewBox="0 0 1200 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="360" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B1020"/>
+      <stop offset="1" stop-color="#151E32"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="170" y1="120" x2="950" y2="270" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A78BFA"/>
+      <stop offset="1" stop-color="#4DE2D5"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
 
+  <rect width="1200" height="360" rx="20" fill="url(#bg)"/>
+
+  <g opacity=".12" stroke="#4DE2D5">
+    <path d="M0 70H120L160 110H280"/>
+    <path d="M0 290H180L220 250H350"/>
+    <path d="M930 65H1030L1070 105H1200"/>
+    <path d="M950 300H1050L1090 260H1200"/>
+    <path d="M80 0V55L110 85"/>
+    <path d="M1120 360V305L1085 270"/>
+  </g>
+
+  <g fill="#4DE2D5" opacity=".7">
+    <circle cx="120" cy="70" r="3"/>
+    <circle cx="280" cy="110" r="3"/>
+    <circle cx="1030" cy="65" r="3"/>
+    <circle cx="350" cy="250" r="3"/>
+    <circle cx="1050" cy="300" r="3"/>
+  </g>
+
+  <rect x="82" y="56" width="240" height="28" rx="14" fill="#151E32" stroke="#334155"/>
+  <circle cx="100" cy="70" r="4" fill="#4DE2D5"/>
+  <text x="114" y="74" fill="#4DE2D5" font-family="monospace" font-size="12" letter-spacing="1.5">RUNTIME / ENGINEERING LAB</text>
+
+  <text x="82" y="165" fill="#F1F5F9" font-family="Arial, sans-serif" font-size="58" font-weight="700" letter-spacing="1">RAJ RAJESHWAR</text>
+
+  <text x="84" y="215" fill="url(#accent)" font-family="Arial, sans-serif" font-size="31" font-weight="600">Engineering Beyond Code.</text>
+
+  <text x="85" y="260" fill="#CBD5E1" font-family="Arial, sans-serif" font-size="17">Software Engineer  ·  Problem Solver  ·  AI Builder</text>
+
+  <path d="M85 286H1115" stroke="#334155"/>
+
+  <text x="85" y="319" fill="#4DE2D5" font-family="monospace" font-size="13" letter-spacing="2">THINK. BUILD. DEBUG. INNOVATE.</text>
+  <text x="1115" y="319" fill="#94A3B8" font-family="monospace" font-size="12" text-anchor="end">SYSTEM STATUS: ONLINE</text>
+
+  <circle cx="1100" cy="70" r="23" stroke="#A78BFA" stroke-opacity=".5"/>
+  <circle cx="1100" cy="70" r="12" fill="#A78BFA" fill-opacity=".2" filter="url(#glow)"/>
+  <circle cx="1100" cy="70" r="4" fill="#4DE2D5"/>
+</svg>
