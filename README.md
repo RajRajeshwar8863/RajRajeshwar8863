@@ -1,4 +1,7 @@
 ## Hi there 👋
+<p align="center">
+  <img src="assets/runtime-banner.svg" width="100%" alt="RUNTIME - Engineering Beyond Code"/>
+</p>
 
 <!--
 **RajRajeshwar8863/RajRajeshwar8863** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
