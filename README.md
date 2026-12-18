@@ -2,7 +2,9 @@
 
 <h1>RAJ RAJESHWAR</h1>
 
-<h3>SOFTWARE ENGINEER INTERN · PROBLEM SOLVER</h3>
+<hr width="100%"/>
+
+<h2>SOFTWARE ENGINEER · PROBLEM SOLVER</h2>
 
 <p><strong>Building useful software. Solving problems. Learning continuously.</strong></p>
 
@@ -23,13 +25,13 @@
       </p>
       <p>
         <a href="https://github.com/RajRajeshwar8863">
-          <img src="https://img.shields.io/badge/EXPLORE_GITHUB-111827?style=for-the-badge&logo=github&logoColor=white" alt="Explore GitHub"/>
+          <img src="https://img.shields.io/badge/EXPLORE_GITHUB-0B0F0C?style=for-the-badge&logo=github&logoColor=00FF66&labelColor=0B0F0C&color=C6FF00" alt="Explore GitHub"/>
         </a>
         <a href="#03--projects">
-          <img src="https://img.shields.io/badge/PROJECTS-2F8D46?style=for-the-badge&logo=gitbook&logoColor=white" alt="Projects"/>
+          <img src="https://img.shields.io/badge/PROJECTS-0B0F0C?style=for-the-badge&logo=gitbook&logoColor=0B0F0C&labelColor=C6FF00&color=C6FF00" alt="Projects"/>
         </a>
         <a href="#06--connect">
-          <img src="https://img.shields.io/badge/CONNECT-0B6E4F?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect"/>
+          <img src="https://img.shields.io/badge/CONNECT-0B0F0C?style=for-the-badge&logo=linkedin&logoColor=0B0F0C&labelColor=C6FF00&color=C6FF00" alt="Connect"/>
         </a>
       </p>
     </td>
@@ -46,18 +48,18 @@
 <br/><br/>
 
 <a href="https://leetcode.com/u/rajrajeshwar7/">
-  <img src="https://img.shields.io/badge/LEETCODE-1%2C183%2B_SOLVED-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode"/>
+  <img src="https://img.shields.io/badge/LEETCODE-1%2C183%2B_SOLVED-C6FF00?style=flat-square&logo=leetcode&logoColor=0B0F0C" alt="LeetCode"/>
 </a>
 <a href="https://www.geeksforgeeks.org/user/rsrungtn2e8/">
-  <img src="https://img.shields.io/badge/GFG-1%2C000%2B_SOLVED-2F8D46?style=flat-square&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks"/>
+  <img src="https://img.shields.io/badge/GFG-1%2C000%2B_SOLVED-C6FF00?style=flat-square&logo=geeksforgeeks&logoColor=0B0F0C" alt="GeeksforGeeks"/>
 </a>
-<img src="https://komarev.com/ghpvc/?username=RajRajeshwar8863&style=flat-square&color=2F8D46&label=PROFILE+VIEWS" alt="Profile views"/>
+<img src="https://komarev.com/ghpvc/?username=RajRajeshwar8863&style=flat-square&color=C6FF00&labelColor=0B0F0C&label=PROFILE+VIEWS" alt="Profile views"/>
 
 </div>
 
 ---
 
-## 01 / ABOUT ME
+## `01 / ABOUT`
 
 I am a **B.Tech Computer Science & Engineering graduate** from **Rungta College of Engineering & Technology, Bhilai** (2022–2026), with a CGPA of **8.4/10**. I currently work as a **Software Engineer Intern at Royal Cyber**, where I am gaining experience in mainframe technologies, modernization workflows, and software development.
 
@@ -71,7 +73,7 @@ I am a **B.Tech Computer Science & Engineering graduate** from **Rungta College 
 - **School achievements:** Class XII – **92.4%**, School Rank 3rd and CCL Laal Ladli Scholar; Class X – **91.66%**.
 - **Certifications:** Data Structures & Algorithms (Coding Spoon), Data Analytics with Python (Coding Spoon), and Certified Full Stack Developer (Nexus).
 
-## 02 / TECH ARSENAL
+## `02 / TECH ARSENAL`
 
 <div align="center">
 
@@ -89,7 +91,7 @@ I am a **B.Tech Computer Science & Engineering graduate** from **Rungta College 
 | **Generative AI** | LLMs, RAG, Embeddings, Vector Databases, Semantic Search, Prompt Engineering, AI Agents, Tool Calling, Gemini API |
 | **Core CS** | Data Structures & Algorithms, OOP, DBMS, Operating Systems, Computer Networks |
 
-## 03 / PROJECTS
+## `03 / PROJECTS`
 
 ### [DSA Visualizer Pro](https://github.com/RajRajeshwar8863/DSA-visualizer-pro)
 Interactive algorithm visualizer built with React. It helps users understand sorting, searching, and graph algorithms through step-by-step execution.
@@ -127,20 +129,20 @@ A web utility project for converting Word documents into PDF format.
 - **AI-Powered Autonomous Project Development & Debugging Agent:** Built a Gemini-powered assistant that turns natural-language requirements into editable project files and supports iterative code analysis and repair.
 - **CA Vision-to-COBOL Conversion Validation:** Tested a Python-based conversion utility by running source programs, reviewing generated COBOL and logs, and documenting conversion gaps or output discrepancies.
 
-## 04 / GITHUB & CODING ANALYTICS
+## `04 / GITHUB ANALYTICS`
 
 <div align="center">
 
 <a href="https://github.com/RajRajeshwar8863">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=RajRajeshwar8863&show_icons=true&hide_border=true&bg_color=0D1117&title_color=2F8D46&icon_color=00C853&text_color=E6EDF3" alt="GitHub statistics"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=RajRajeshwar8863&show_icons=true&hide_border=true&bg_color=0B0F0C&title_color=C6FF00&icon_color=00FF66&text_color=E5F5E9" alt="GitHub statistics"/>
 </a>
 <a href="https://github.com/RajRajeshwar8863">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RajRajeshwar8863&layout=compact&hide_border=true&bg_color=0D1117&title_color=2F8D46&text_color=E6EDF3" alt="Most used languages"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RajRajeshwar8863&layout=compact&hide_border=true&bg_color=0B0F0C&title_color=C6FF00&text_color=E5F5E9" alt="Most used languages"/>
 </a>
 
 <br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=RajRajeshwar8863&hide_border=true&background=0D1117&ring=2F8D46&fire=00C853&currStreakLabel=2F8D46&sideLabels=E6EDF3&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=9AA4B2" alt="GitHub contribution streak"/>
+<img width="75%" src="https://streak-stats.demolab.com?user=RajRajeshwar8863&hide_border=true&background=0B0F0C&ring=C6FF00&fire=00FF66&currStreakLabel=C6FF00&sideLabels=E5F5E9&currStreakNum=E5F5E9&sideNums=E5F5E9&dates=9AA79D" alt="GitHub contribution streak"/>
 
 <br/><br/>
 
@@ -153,7 +155,7 @@ A web utility project for converting Word documents into PDF format.
 
 </div>
 
-## 05 / CURRENT MISSION
+## `05 / CURRENT MISSION`
 
 - Strengthening problem-solving skills and DSA fundamentals.
 - Improving Git and GitHub workflows for collaborative development.
@@ -161,21 +163,21 @@ A web utility project for converting Word documents into PDF format.
 - Exploring mainframe modernization and Endevor-to-Git migration.
 - Building practical applications with LLMs, RAG, and AI agents.
 
-## 06 / CONNECT
+## `06 / CONNECT`
 
 <div align="center">
 
 <a href="https://github.com/RajRajeshwar8863">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/GitHub-0B0F0C?style=for-the-badge&logo=github&logoColor=C6FF00" alt="GitHub"/>
 </a>
 <a href="https://leetcode.com/u/rajrajeshwar7/">
-  <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
+  <img src="https://img.shields.io/badge/LeetCode-0B0F0C?style=for-the-badge&logo=leetcode&logoColor=C6FF00" alt="LeetCode"/>
 </a>
 <a href="https://www.geeksforgeeks.org/user/rsrungtn2e8/">
-  <img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks"/>
+  <img src="https://img.shields.io/badge/GeeksforGeeks-0B0F0C?style=for-the-badge&logo=geeksforgeeks&logoColor=C6FF00" alt="GeeksforGeeks"/>
 </a>
 <a href="mailto:rajrajeshwar8863@gmail.com">
-  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  <img src="https://img.shields.io/badge/Email-0B0F0C?style=for-the-badge&logo=gmail&logoColor=C6FF00" alt="Email"/>
 </a>
 
 <br/><br/>
