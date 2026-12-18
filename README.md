@@ -157,26 +157,23 @@ A web utility project for converting Word documents into PDF format.
 
 ## `05 / BADGES & ACHIEVEMENTS`
 
-### 🏅 LeetCode Badge Showcase
+### 🏅 Badge Showcase
 
 <div align="center">
 
-<img src="./assets/leetcode-badge-50-days-spin-float.gif"
-     width="150"
-     alt="LeetCode 50 Days Badge"/>
+<div style="display: flex; justify-content: center; align-items: center; gap: 18px; flex-wrap: nowrap; overflow-x: auto;">
 
-<img src="./assets/leetcode-3-mar-badge-spin-float.gif"
-     width="150"
-     alt="LeetCode 3 MAR Badge"/>
+<img src="./assets/badge-1.gif" width="110" alt="Badge 1"/>
+<img src="./assets/badge-2.gif" width="110" alt="Badge 2"/>
+<img src="./assets/badge-3.gif" width="110" alt="Badge 3"/>
+<img src="./assets/badge-4.gif" width="110" alt="Badge 4"/>
+<img src="./assets/badge-5.gif" width="110" alt="Badge 5"/>
+<img src="./assets/badge-6.gif" width="110" alt="Badge 6"/>
+<img src="./assets/badge-7.gif" width="110" alt="Badge 7"/>
+<img src="./assets/badge-8.gif" width="110" alt="Badge 8"/>
+<img src="./assets/badge-9.gif" width="110" alt="Badge 9"/>
 
-<img src="./assets/leetcode-pd-introduction-badge-spin-float.gif"
-     width="150"
-     alt="LeetCode PD Introduction Badge"/>
-
-<img src="./assets/leetcode-sql-badge-spin-float.gif"
-     width="150"
-     alt="LeetCode SQL Badge"/>
-
+</div>
 </div>
 
 
