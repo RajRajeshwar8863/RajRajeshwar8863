@@ -157,8 +157,6 @@ A web utility project for converting Word documents into PDF format.
 
 ## `05 / BADGES & ACHIEVEMENTS`
 
-### 🏅 LeetCode Badge Showcase
-
 <div align="center">
 
 <img src="./assets/leetcode-badge-200-days-spin-float.gif" width="110"/>
@@ -166,6 +164,7 @@ A web utility project for converting Word documents into PDF format.
 <img src="./assets/leetcode-badge-100-days-spin-float.gif" width="110"/>
 <img src="./assets/leetcode-badge-300-days-spin-float.gif" width="110"/>
 <img src="./assets/leetcode-badge-150-days-spin-float.gif" width="110"/>
+
 <img src="./assets/leetcode-badge-50-days-spin-float.gif" width="110"/>
 <img src="./assets/leetcode-3-mar-badge-spin-float.gif" width="110"/>
 <img src="./assets/leetcode-pd-introduction-badge-spin-float.gif" width="110"/>
