@@ -154,19 +154,31 @@ A web utility project for converting Word documents into PDF format.
 
 </div>
 
+
 ## `05 / BADGES & ACHIEVEMENTS`
 
 ### 🏅 LeetCode Badge Showcase
 
 <div align="center">
 
-<img src="./assets/leetcode-50-days-original-float-spin.gif"
-     width="130"
-     alt="LeetCode 50 Days Animated Badge"/>
+<img src="./assets/leetcode-badge-50-days-spin-float.gif"
+     width="150"
+     alt="LeetCode 50 Days Badge"/>
 
-<p><strong>50 Days Badge · 2026</strong></p>
+<img src="./assets/leetcode-3-mar-badge-spin-float.gif"
+     width="150"
+     alt="LeetCode 3 MAR Badge"/>
+
+<img src="./assets/leetcode-pd-introduction-badge-spin-float.gif"
+     width="150"
+     alt="LeetCode PD Introduction Badge"/>
+
+<img src="./assets/leetcode-sql-badge-spin-float.gif"
+     width="150"
+     alt="LeetCode SQL Badge"/>
 
 </div>
+
 
 ## `06 / CURRENT MISSION`
 
