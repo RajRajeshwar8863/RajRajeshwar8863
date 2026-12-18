@@ -1,96 +1,185 @@
-<div align="center"><table>
-<tr>
-<td width="62%" valign="middle" align="left">RAJ RAJESHWAR
-SOFTWARE ENGINEER · PROBLEM SOLVER
-Building useful software. Solving problems. Learning continuously.
+<div align="center">
 
-C++ · Python · JavaScript · React · GenAI
+<h1>RAJ RAJESHWAR</h1>
+
+<h3>SOFTWARE ENGINEER INTERN · PROBLEM SOLVER</h3>
+
+<p><strong>Building useful software. Solving problems. Learning continuously.</strong></p>
+
+<p>
+  C++ &nbsp;·&nbsp; Python &nbsp;·&nbsp; JavaScript &nbsp;·&nbsp; React &nbsp;·&nbsp; GenAI
+</p>
+
+</div>
+
+<table>
+  <tr>
+    <td width="65%" valign="middle">
+      <h2>Welcome to my GitHub!</h2>
+      <p>
+        I am a Computer Science and Engineering graduate and Software Engineer Intern at
+        <strong>Royal Cyber</strong>. I enjoy solving algorithmic problems, building practical
+        applications, and exploring software engineering and AI technologies.
+      </p>
+      <p>
+        <a href="https://github.com/RajRajeshwar8863">
+          <img src="https://img.shields.io/badge/EXPLORE_GITHUB-111827?style=for-the-badge&logo=github&logoColor=white" alt="Explore GitHub"/>
+        </a>
+        <a href="#03--projects">
+          <img src="https://img.shields.io/badge/PROJECTS-2F8D46?style=for-the-badge&logo=gitbook&logoColor=white" alt="Projects"/>
+        </a>
+        <a href="#06--connect">
+          <img src="https://img.shields.io/badge/CONNECT-0B6E4F?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect"/>
+        </a>
+      </p>
+    </td>
+    <td width="35%" align="center" valign="middle">
+      <img src="./assets/second-portrait-matrix-reveal.gif" width="260" alt="Raj Rajeshwar green Matrix portrait"/>
+    </td>
+  </tr>
+</table>
+
+<div align="center">
+
+<strong>ROYAL CYBER</strong> &nbsp;·&nbsp; <strong>COMPUTER SCIENCE & ENGINEERING</strong> &nbsp;·&nbsp; <strong>INDIA</strong>
+
+<br/><br/>
+
+<a href="https://leetcode.com/u/rajrajeshwar7/">
+  <img src="https://img.shields.io/badge/LEETCODE-1%2C183%2B_SOLVED-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode"/>
+</a>
+<a href="https://www.geeksforgeeks.org/user/rsrungtn2e8/">
+  <img src="https://img.shields.io/badge/GFG-1%2C000%2B_SOLVED-2F8D46?style=flat-square&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks"/>
+</a>
+<img src="https://komarev.com/ghpvc/?username=RajRajeshwar8863&style=flat-square&color=2F8D46&label=PROFILE+VIEWS" alt="Profile views"/>
+
+</div>
+
+---
+
+## 01 / ABOUT ME
+
+I am a **B.Tech Computer Science & Engineering graduate** from **Rungta College of Engineering & Technology, Bhilai** (2022–2026), with a CGPA of **8.4/10**. I currently work as a **Software Engineer Intern at Royal Cyber**, where I am gaining experience in mainframe technologies, modernization workflows, and software development.
+
+- **Problem solving:** Solved **1,183+ problems on LeetCode** and **1,000+ on GeeksforGeeks**.
+- **GFG achievement:** Institute Rank **3** with a coding score of **2,600+**.
+- **LeetCode achievement:** Earned **13 badges**, including the **500 Days Badge**.
+- **HackerRank:** **5★** in Problem Solving and **5★** in SQL.
+- **Aptitude & hiring assessments:** Qualified **TCS NQT Prime** and **AMCAT**; secured **Rank 1 in college** in AMCAT.
+- **Mainframe modernization:** Selected for an **Endevor-to-Git migration initiative**; developing skills in Git, Linux, shell scripting, and Jenkins.
+- **Conversion testing:** Supporting validation of a Python-based **CA Vision-to-COBOL converter** by reviewing generated COBOL, conversion logs, and source-logic consistency.
+- **School achievements:** Class XII – **92.4%**, School Rank 3rd and CCL Laal Ladli Scholar; Class X – **91.66%**.
+- **Certifications:** Data Structures & Algorithms (Coding Spoon), Data Analytics with Python (Coding Spoon), and Certified Full Stack Developer (Nexus).
+
+## 02 / TECH ARSENAL
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=cpp,python,js,react,html,css,mysql,git,github,linux,jenkins,vscode&theme=dark" alt="Technology stack"/>
+
+</div>
+
+| Category | Skills |
+|---|---|
+| **Programming** | C++, Python, JavaScript |
+| **Frontend** | React.js, HTML, CSS |
+| **Databases** | MySQL, DB2 |
+| **Mainframe** | COBOL, JCL, REXX, VSAM, CA Vision / DYL280 |
+| **DevOps & Tools** | Git, GitHub, Linux, Shell Scripting, Jenkins, VS Code |
+| **Generative AI** | LLMs, RAG, Embeddings, Vector Databases, Semantic Search, Prompt Engineering, AI Agents, Tool Calling, Gemini API |
+| **Core CS** | Data Structures & Algorithms, OOP, DBMS, Operating Systems, Computer Networks |
+
+## 03 / PROJECTS
+
+### [DSA Visualizer Pro](https://github.com/RajRajeshwar8863/DSA-visualizer-pro)
+Interactive algorithm visualizer built with React. It helps users understand sorting, searching, and graph algorithms through step-by-step execution.
+
+**Tech:** React · JavaScript · Data Structures & Algorithms
+
+### [AI Calculator](https://github.com/RajRajeshwar8863/Ai-Calculator)
+AI-powered calculator designed to accept natural-language math queries and provide solutions.
+
+**Tech:** HTML · CSS · JavaScript
+
+### [Gemini Clone](https://github.com/RajRajeshwar8863/Gemini_clone)
+A conversational interface inspired by Gemini, exploring an AI-powered chat experience.
+
+**Tech:** JavaScript
+
+### [Metro for All Cities](https://github.com/RajRajeshwar8863/Metro-For-All-Cities)
+A C++ project focused on metro-related functionality and city connectivity.
+
+**Tech:** C++
+
+### [Netflix Clone](https://github.com/RajRajeshwar8863/Netflix_clone)
+A Netflix-inspired frontend project with a familiar streaming-platform interface.
+
+**Tech:** JavaScript
+
+### [Word to PDF](https://github.com/RajRajeshwar8863/WordToPdf)
+A web utility project for converting Word documents into PDF format.
+
+**Tech:** JavaScript
+
+### Additional Engineering Work
+
+- **C-Like Interpreter:** Developed a C++ mini-interpreter featuring lexical analysis, token classification, a symbol table, expression evaluation with operator precedence, and basic error handling.
+- **AI-Powered Autonomous Project Development & Debugging Agent:** Built a Gemini-powered assistant that turns natural-language requirements into editable project files and supports iterative code analysis and repair.
+- **CA Vision-to-COBOL Conversion Validation:** Tested a Python-based conversion utility by running source programs, reviewing generated COBOL and logs, and documenting conversion gaps or output discrepancies.
+
+## 04 / GITHUB & CODING ANALYTICS
+
+<div align="center">
 
 <a href="https://github.com/RajRajeshwar8863">
-  <img src="https://img.shields.io/badge/EXPLORE_GITHUB-0B0F0C?style=for-the-badge&logo=github&logoColor=00FF66&color=C6FF00" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=RajRajeshwar8863&show_icons=true&hide_border=true&bg_color=0D1117&title_color=2F8D46&icon_color=00C853&text_color=E6EDF3" alt="GitHub statistics"/>
 </a>
-<a href="#03--projects">
-  <img src="https://img.shields.io/badge/PROJECTS-0B0F0C?style=for-the-badge&logo=gitbook&color=C6FF00" />
+<a href="https://github.com/RajRajeshwar8863">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RajRajeshwar8863&layout=compact&hide_border=true&bg_color=0D1117&title_color=2F8D46&text_color=E6EDF3" alt="Most used languages"/>
 </a>
-<a href="#07--connect">
-  <img src="https://img.shields.io/badge/CONNECT-0B0F0C?style=for-the-badge&logo=linkedin&color=C6FF00" />
-</a></td>
-<td width="38%" align="center" valign="middle"><img src="./assets/second-portrait-matrix-reveal.gif" width="270" alt="Raj Rajeshwar second green Matrix portrait" /></td>
-</tr>
-</table><img src="https://capsule-render.vercel.app/api?type=rect&color=0B0F0C&height=3" width="100%" />ROYAL CYBER   ·   COMPUTER SCIENCE & ENGINEERING   ·   INDIA
+
+<br/>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=RajRajeshwar8863&hide_border=true&background=0D1117&ring=2F8D46&fire=00C853&currStreakLabel=2F8D46&sideLabels=E6EDF3&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=9AA4B2" alt="GitHub contribution streak"/>
+
+<br/><br/>
 
 <a href="https://leetcode.com/u/rajrajeshwar7/">
-  <img src="https://img.shields.io/badge/LEETCODE-1,183%2B_SOLVED-FFA116?style=flat-square&logo=leetcode&logoColor=black" />
-</a>
-&nbsp;
-<a href="https://www.geeksforgeeks.org/user/rsrungtn2e8/">
-  <img src="https://img.shields.io/badge/GFG-1,000%2B_SOLVED-2F8D46?style=flat-square&logo=geeksforgeeks&logoColor=white" />
-</a>
-&nbsp;
-<img src="https://komarev.com/ghpvc/?username=RajRajeshwar8863&style=flat-square&color=C6FF00&label=PROFILE+VIEWS" /></div>01 / ABOUT
-Software Engineer Intern at Royal Cyber and Computer Science & Engineering graduate from Rungta College of Engineering & Technology, Bhilai (B.Tech, 2022–2026; CGPA: 8.4/10). Interested in building practical software, solving algorithmic problems and exploring AI-powered applications.
-- 💻 Currently gaining hands-on exposure to mainframe technologies and modernization workflows.
-- 🔄 Selected for an Endevor-to-Git migration initiative, developing skills in Git, Linux, shell scripting and Jenkins.
-- 🧪 Supporting validation of a Python-based CA Vision-to-COBOL conversion utility by reviewing generated COBOL, conversion logs and source-logic consistency.
-- 🧠 Solved 1,183+ problems on LeetCode and 1,000+ on GeeksforGeeks.
-- 🏅 GeeksforGeeks Institute Rank 3 with a 2,600+ coding score; 13 LeetCode badges, including the 500 Days Badge.
-- ⭐ HackerRank: 5★ in Problem Solving and 5★ in SQL.
-- 🎯 TCS NQT Prime qualified; AMCAT qualified with Rank 1 in college.
-- 🎓 Class XII: 92.4%, School Rank 3rd and CCL Laal Ladli Scholar; Class X: 91.66%.
-- 📜 Certifications: Data Structures & Algorithms (Coding Spoon), Data Analytics with Python (Coding Spoon) and Certified Full Stack Developer (Nexus).
-02 / TECH ARSENAL
-<div align="center"><img src="https://skillicons.dev/icons?i=cpp,python,js,react,html,css,mysql,git,github,linux,jenkins,vscode&theme=dark" /></div>Area	Technologies and concepts
-Programming	C++, Python, JavaScript
-Frontend	React.js, HTML, CSS
-Databases	MySQL, DB2
-Mainframe	COBOL, JCL, REXX, VSAM, CA Vision / DYL280
-DevOps & Tools	Git, GitHub, Linux, Shell Scripting, Jenkins, VS Code
-Generative AI	LLMs, RAG, Embeddings, Vector Databases, Semantic Search, Prompt Engineering, AI Agents, Tool Calling, Gemini API
-Core CS	Data Structures & Algorithms, OOP, DBMS, Operating Systems, Computer Networks
-03 / PROJECTS
-PROJECT	DESCRIPTION	STACK
-DSA Visualizer Pro	Interactive algorithm visualizer with step-by-step execution for sorting, searching and graph algorithms.	React, JavaScript
-AI Calculator	AI-powered calculator designed to accept natural-language math queries and return solutions.	HTML, CSS, JavaScript
-Gemini Clone	Conversational interface inspired by Gemini, exploring an AI chat experience.	JavaScript
-Metro for All Cities	C++ project focused on metro-related functionality and city connectivity.	C++
-Netflix Clone	Netflix-inspired frontend application with a familiar streaming interface.	JavaScript
-Word to PDF	Utility project for converting Word documents into PDF format.	JavaScript
-Additional engineering projects
-- C-Like Interpreter: Built a C++ mini-interpreter with a custom lexer, token classification, symbol-table-based variable storage, expression evaluation with operator precedence and basic error handling.
-- AI-Powered Autonomous Project Development & Debugging Agent: Developed a Gemini-powered assistant that translates natural-language requirements into editable project files and supports iterative code analysis and repair.
-- CA Vision-to-COBOL Conversion Validation: Tested a Python-based conversion utility by running source programs, reviewing generated COBOL and logs, and documenting conversion gaps or output discrepancies.
-04 / GITHUB ANALYTICS
-<div align="center"><img height="165" src="https://github-readme-stats.vercel.app/api?username=RajRajeshwar8863&show_icons=true&hide_border=true&bg_color=0B0F0C&title_color=C6FF00&icon_color=00FF66&text_color=E5F5E9" /><img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RajRajeshwar8863&layout=compact&hide_border=true&bg_color=0B0F0C&title_color=C6FF00&text_color=E5F5E9" />
-<img width="75%" src="https://streak-stats.demolab.com?user=RajRajeshwar8863&hide_border=true&background=0B0F0C&ring=C6FF00&fire=00FF66&currStreakLabel=C6FF00&sideLabels=E5F5E9&currStreakNum=E5F5E9&sideNums=E5F5E9&dates=9AA79D" />
-
-
-<a href="https://leetcode.com/u/rajrajeshwar7/">
-  <img src="https://img.shields.io/badge/LeetCode-1,183%2B_Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+  <img src="https://img.shields.io/badge/VIEW_LEETCODE_PROFILE-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode profile"/>
 </a>
 <a href="https://www.geeksforgeeks.org/user/rsrungtn2e8/">
-  <img src="https://img.shields.io/badge/GeeksforGeeks-1,000%2B_Solved-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" />
-</a></div>05 / CURRENT MISSION
-> strengthening_dsa_and_problem_solving     [ ONGOING ]
-> learning_git_and_github                   [ IN PROGRESS ]
-> exploring_linux_and_shell_scripting       [ IN PROGRESS ]
-> learning_jenkins_and_ci_cd                [ IN PROGRESS ]
-> understanding_mainframe_modernization     [ ONGOING ]
-> building_llm_and_ai_agent_projects        [ ONGOING ]
-06 / CONNECT
-<div align="center"><a href="https://github.com/RajRajeshwar8863">
-  <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/VIEW_GFG_PROFILE-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks profile"/>
+</a>
+
+</div>
+
+## 05 / CURRENT MISSION
+
+- Strengthening problem-solving skills and DSA fundamentals.
+- Improving Git and GitHub workflows for collaborative development.
+- Learning Linux, shell scripting, Jenkins, and CI/CD practices.
+- Exploring mainframe modernization and Endevor-to-Git migration.
+- Building practical applications with LLMs, RAG, and AI agents.
+
+## 06 / CONNECT
+
+<div align="center">
+
+<a href="https://github.com/RajRajeshwar8863">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
 <a href="https://leetcode.com/u/rajrajeshwar7/">
-  <img src="https://img.shields.io/badge/LEETCODE-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+  <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
 </a>
 <a href="https://www.geeksforgeeks.org/user/rsrungtn2e8/">
-  <img src="https://img.shields.io/badge/GEEKSFORGEEKS-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" />
+  <img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks"/>
 </a>
 <a href="mailto:rajrajeshwar8863@gmail.com">
-  <img src="https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
 
+<br/><br/>
 
-> keep_learning(); keep_building();
-Code. Create. Repeat. 💚
+**“Learn continuously. Build thoughtfully. Solve meaningfully.”**
+
 </div>
