@@ -169,6 +169,7 @@ A web utility project for converting Word documents into PDF format.
   <img src="./assets/leetcode-pd-introduction-badge-spin-float.gif" width="105"/>
   <img src="./assets/leetcode-sql-badge-spin-float.gif" width="105"/>
   <img src="./assets/leetcode-50-days-original-float-spin.gif" width="105"/>
+  <img src="./assets/leetcode-badge-100-days-spin-float copy.gif" width="105"/>
 </div>
 
 
