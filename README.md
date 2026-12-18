@@ -154,7 +154,21 @@ A web utility project for converting Word documents into PDF format.
 
 </div>
 
-## `05 / CURRENT MISSION`
+## `05 / BADGES & ACHIEVEMENTS`
+
+### 🏅 LeetCode Badge Showcase
+
+<div align="center">
+
+<img src="./assets/leetcode-50-days-original-float-spin.gif"
+     width="130"
+     alt="LeetCode 50 Days Animated Badge"/>
+
+<p><strong>50 Days Badge · 2026</strong></p>
+
+</div>
+
+## `06 / CURRENT MISSION`
 
 - Strengthening problem-solving skills and DSA fundamentals.
 - Improving Git and GitHub workflows for collaborative development.
@@ -162,7 +176,7 @@ A web utility project for converting Word documents into PDF format.
 - Exploring mainframe modernization and Endevor-to-Git migration.
 - Building practical applications with LLMs, RAG, and AI agents.
 
-## `06 / CONNECT`
+## `07 / CONNECT`
 
 <div align="center">
 
