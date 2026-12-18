@@ -157,21 +157,22 @@ A web utility project for converting Word documents into PDF format.
 
 ## `05 / BADGES & ACHIEVEMENTS`
 
-<div align="center">
-
-<img src="./assets/leetcode-badge-200-days-spin-float.gif" width="110"/>
-<img src="./assets/leetcode-badge-20-days-spin-float.gif" width="110"/>
-<img src="./assets/leetcode-badge-100-days-spin-float.gif" width="110"/>
-<img src="./assets/leetcode-badge-300-days-spin-float.gif" width="110"/>
-<img src="./assets/leetcode-badge-150-days-spin-float.gif" width="110"/>
-
-<img src="./assets/leetcode-badge-50-days-spin-float.gif" width="110"/>
-<img src="./assets/leetcode-3-mar-badge-spin-float.gif" width="110"/>
-<img src="./assets/leetcode-pd-introduction-badge-spin-float.gif" width="110"/>
-<img src="./assets/leetcode-sql-badge-spin-float.gif" width="110"/>
-<img src="./assets/leetcode-50-days-original-float-spin.gif" width="110"/>
-
-</div>
+<table>
+  <tr>
+    <td align="center"><img src="./assets/leetcode-badge-200-days-spin-float.gif" width="100"/></td>
+    <td align="center"><img src="./assets/leetcode-badge-20-days-spin-float.gif" width="100"/></td>
+    <td align="center"><img src="./assets/leetcode-badge-100-days-spin-float.gif" width="100"/></td>
+    <td align="center"><img src="./assets/leetcode-badge-300-days-spin-float.gif" width="100"/></td>
+    <td align="center"><img src="./assets/leetcode-badge-150-days-spin-float.gif" width="100"/></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="./assets/leetcode-badge-50-days-spin-float.gif" width="100"/></td>
+    <td align="center"><img src="./assets/leetcode-3-mar-badge-spin-float.gif" width="100"/></td>
+    <td align="center"><img src="./assets/leetcode-pd-introduction-badge-spin-float.gif" width="100"/></td>
+    <td align="center"><img src="./assets/leetcode-sql-badge-spin-float.gif" width="100"/></td>
+    <td align="center"><img src="./assets/leetcode-50-days-original-float-spin.gif" width="100"/></td>
+  </tr>
+</table>
 
 
 ## `06 / CURRENT MISSION`
