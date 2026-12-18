@@ -62,7 +62,7 @@
 
 I am a **B.Tech Computer Science & Engineering graduate** from **Rungta College of Engineering & Technology, Bhilai** (2022–2026), with a CGPA of **8.4/10**. I currently work as a **Software Engineer Intern at Royal Cyber**, where I am gaining experience in mainframe technologies, modernization workflows, and software development.
 
-- **Problem solving:** Solved **1,183+ problems on LeetCode** and **1,000+ on GeeksforGeeks**.
+- **Problem solving:** Solved **1,200+ problems on LeetCode** and **1,000+ on GeeksforGeeks**.
 - **GFG achievement:** Institute Rank **3** with a coding score of **2,600+**.
 - **LeetCode achievement:** Earned **13 badges**, including the **500 Days Badge**.
 - **HackerRank:** **5★** in Problem Solving and **5★** in SQL.
