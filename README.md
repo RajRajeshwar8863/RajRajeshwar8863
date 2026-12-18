@@ -53,7 +53,6 @@
 <a href="https://www.geeksforgeeks.org/user/rsrungtn2e8/">
   <img src="https://img.shields.io/badge/GFG-1%2C000%2B_SOLVED-C6FF00?style=flat-square&logo=geeksforgeeks&logoColor=0B0F0C" alt="GeeksforGeeks"/>
 </a>
-<img src="https://komarev.com/ghpvc/?username=RajRajeshwar8863&style=flat-square&color=C6FF00&labelColor=0B0F0C&label=PROFILE+VIEWS" alt="Profile views"/>
 
 </div>
 
